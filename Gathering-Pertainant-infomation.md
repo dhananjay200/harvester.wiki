@@ -21,6 +21,8 @@ Working systems:-
 A harvester is disclosed for harvesting leafy vegetables, lettuce and the like which are very delicate and which are grown in precisely configured beds of either a regular or single width (40 inches or 42 inches) or a double width (80 inches). A conveyer/cutter assembly is located on one side of the harvester centerline and has a width somewhat exceeding the width of a single width bed. The wheels on each side are separated by somewhat more than the width of a double bed. The driver and engine is located on the other side of the centerline. Such a harvester can cut single width beds, or can cut double width beds by making a first pass in one direction and a second pass in the other direction. An improved single conveyer/cutter assembly is disclosed along with a method of harvesting and processing leafy vegetables to reduce the amount of debris and unwanted material in the harvested leafy vegetables.
 **Working systems:-**
 
+![](https://github.com/dhananjay200/harvester/blob/master/2.jpg)
+
 
 
 
