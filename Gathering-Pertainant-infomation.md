@@ -6,7 +6,7 @@ Working systems:-
 •	Washing system
 •	Vibration table
 
-https://github.com/dhananjay200/harvester/blob/master/1.jpg
+![](https://github.com/dhananjay200/harvester/blob/master/1.jpg)
 
 
 
