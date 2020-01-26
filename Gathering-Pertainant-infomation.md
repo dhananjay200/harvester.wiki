@@ -277,8 +277,9 @@ These are the products available in the market which are currently used in the m
 https://www.sormac.eu/en/machines/leafy-vegetables/
 
 
-**# Salad Washer (Bubble Washer)**
-SS Engineers & Consultants specializes in offering an excellent range of Salad Washing Machine that is mainly used for washing leafy vegetables. This machine could be called a bubble washing machine or air bubble washing machine. It is mainly used to wash & clean vegetables, fruits, aquatic product, such as tomatoes, spinach, celery, cucumber, cabbage, Apples, tomatoes, green vegetables, wheat seeding, mango, grapes, and other fruit and vegetable cleaning. It is a special machine for washing & cleaning food. We can also provide Fruit and vegetable washing and drying production line.
+**# Salad Washer (Bubble Washer)**                        
+SS Engineers & Consultants specializes in offering an excellent range of Salad Washing Machine that is mainly used for washing leafy vegetables. This machine could be called a bubble washing machine or air bubble washing machine. It is mainly used to wash & clean vegetables, fruits, aquatic product, such as tomatoes, spinach, celery, cucumber, cabbage, Apples, tomatoes, green vegetables, wheat seeding, mango, grapes, and other fruit and vegetable cleaning. It is a special machine for washing & cleaning food. We can also provide Fruit and vegetable washing and drying production line.          
+![](https://github.com/dhananjay200/harvester/blob/master/8.jpg)              
  
 
 
