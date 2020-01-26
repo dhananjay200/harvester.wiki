@@ -35,6 +35,7 @@ A harvester is disclosed for harvesting leafy vegetables, lettuce and the like w
 
 •	 
 https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwirw8uklKHnAhWsyDgGHYdEBJQQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.shutterstock.com%2Fimage-photo%2Fworking-parts-new-agricultural-harvester-machine-1470373340&psig=AOvVaw04JSX8cHc4mEryGMLG34O4&ust=1580124374556112
+
 ![](https://github.com/dhananjay200/harvester/blob/master/3.jpg)  
 
 https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjk34rplKHnAhUazjgGHUDvC3kQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.alamy.com%2Fstock-image-combine-harvester-harvesting-of-oats-169266505.html&psig=AOvVaw04JSX8cHc4mEryGMLG34O4&ust=1580124374556112
