@@ -1,10 +1,10 @@
-•	Harvester
-Working systems:-
-•	Shaft
-•	Cutter
-•	Conveyer belt
-•	Washing system
-•	Vibration table
+•	Harvester  
+Working systems:-    
+•	Shaft     
+•	Cutter     
+•	Conveyer belt    
+•	Washing system    
+•	Vibration table    
 
 ![](https://github.com/dhananjay200/harvester/blob/master/1.jpg)
 
