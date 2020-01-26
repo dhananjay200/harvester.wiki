@@ -401,14 +401,15 @@ Technical data:
 •	motor turnovers - 1370 U/min;
 •	2 membranes;
 •	2 vibrators;
-•	stainless steel (frame) oraz plactic (gutter).
+•	stainless steel (frame) oraz plactic (gutter).             
+![](https://github.com/dhananjay200/harvester/blob/master/14.jpg)
  
 
 
 
 
 
-
+https://github.com/dhananjay200/harvester/blob/master/3.jpg
 
 
 
@@ -455,33 +456,31 @@ o	turnovers - 1.430 U/min.
 
 
 
-
-
-
-
+![](https://github.com/dhananjay200/harvester/blob/master/15.jpg)          
+![](https://github.com/dhananjay200/harvester/blob/master/16.jpg)
 
 ________________________________________
-212.14
-Completely stainless steel vibratory row material infeeder for belt (i.e. freezing tunnel belt) with separating sieve
-Overall dimensions:
-•	total length - 2.000 mm
-•	total width - 1.250 mm
-•	total height - 740 mm
-2 motors data:
-•	type - MVSI 15/700 - AB
-•	machine no. - 312522
-•	power supply - 220 V - A-1,62 - Y 380 V - A-0,94 - 50 Hz
-•	turnovers - 1.500 U/min.
-•	power - 0,404 kW
-•	bar vibratory table length - 1.920 mm
-•	bar vibratory table width - 620 mm
-•	vibratory table sides height - 115 mm
-•	infeeding for belt minimum width - 620 mm
+212.14                 
+Completely stainless steel vibratory row material infeeder for belt (i.e. freezing tunnel belt) with separating sieve                   
+Overall dimensions:                        
+•	total length - 2.000 mm             
+•	total width - 1.250 mm                
+•	total height - 740 mm                     
+2 motors data:                         
+•	type - MVSI 15/700 - AB                   
+•	machine no. - 312522                          
+•	power supply - 220 V - A-1,62 - Y 380 V - A-0,94 - 50 Hz                       
+•	turnovers - 1.500 U/min.                  
+•	power - 0,404 kW                    
+•	bar vibratory table length - 1.920 mm                          
+•	bar vibratory table width - 620 mm                             
+•	vibratory table sides height - 115 mm                        
+•	infeeding for belt minimum width - 620 mm                               
  
 
 
-
-
+![](https://github.com/dhananjay200/harvester/blob/master/17.jpg)    
+  
 
 
 
@@ -492,25 +491,25 @@ Overall dimensions:
 
 
  
-The pictures of the machine before reconditioning
+The pictures of the machine before reconditioning                     
 ________________________________________
-212.13
-Vibratory row material infeeder for belt (i.e. freezing tunnel belt)
-Overall dimensions:
-•	length - 2.400 mm;
-•	width - 860 mm;
-•	height - 1.000 mm.
-Technical data:
-•	Manufacturer - Pektowin Jasło, Poland
-•	Type - ZF1
-•	Machine no. - 45
-•	plate vibratory table length - 920 mm
-•	plate vibratory table width - 650 mm
-•	vibratory table sides height - 260 mm
-•	infeeding for belt minimum width - 1.350 mm
-•	motor power - 1,1 kW
-•	power supply - 380 V - 50 Hz - 2/4 A
-•	motor turnovers - 1.415 U/min.
+212.13                  
+Vibratory row material infeeder for belt (i.e. freezing tunnel belt)                     
+Overall dimensions:                   
+•	length - 2.400 mm;                    
+•	width - 860 mm;                         
+•	height - 1.000 mm.                  
+Technical data:                                                     
+•	Manufacturer - Pektowin Jasło, Poland                           
+•	Type - ZF1                        
+•	Machine no. - 45                                                  
+•	plate vibratory table length - 920 mm                                   
+•	plate vibratory table width - 650 mm               
+•	vibratory table sides height - 260 mm                      
+•	infeeding for belt minimum width - 1.350 mm                       
+•	motor power - 1,1 kW           
+•	power supply - 380 V - 50 Hz - 24 A                          
+•	motor turnovers - 1.415 U/min.             
  
 
 
@@ -519,7 +518,7 @@ Technical data:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/18.jpg)            
 
 
 The picture of the machine before reconditioning
@@ -548,7 +547,7 @@ Motor data:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/19.jpg)
 
 The picture of the machine before reconditioning
 ________________________________________
@@ -572,24 +571,27 @@ Motor data:
 
 
 
+![](https://github.com/dhananjay200/harvester/blob/master/20.jpg)     
 
 
 
 
-
-The picture of the machine before reconditioning
+The picture of the machine before reconditioning                
 ________________________________________
-212.10
-Vibratory conveyor with the drip
-Overall dimensions:
-•	total length- 3.430 mm;
-•	total width - 840 mm;
-•	total height - 1.680 mm.
-Technical data:
-•	Producer - Femia, Paris - France;
-•	Type - E/80;
-•	Number - 101 239;
-•	100 E.V. 10;
+212.10                
+Vibratory conveyor with the drip                        
+Overall dimensions:             
+•	total length- 3.430 mm;                      
+•	total width - 840 mm;                    
+•	total height - 1.680 mm.                    
+Technical data:                               
+•	Producer - Femia, Paris - France;                    
+•	Type - E/80;                                     
+•	Number - 101 239;               
+•	100 E.V. 10;     
+
+![](https://github.com/dhananjay200/harvester/blob/master/21.jpg)  
+![](https://github.com/dhananjay200/harvester/blob/master/22.jpg)             
  
 
 
