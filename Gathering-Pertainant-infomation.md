@@ -42,8 +42,8 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjk34rplKHnAhUazjgGH
 
 It is a steel cage or a kind of a structure  which is mounted in the front  of the harvester which is basically used to bend the crops which is inturn helping to cut the crop at a very pefect angle such that it regrows or in many cases it is used to take off only the top part . the lower part of the crop which uis the straw which uis then used to feed the cattle as fodder.
 
-**•Cutter**
-![](https://github.com/dhananjay200/harvester/blob/master/3.jpg)
+**•Cutter**          
+![](https://github.com/dhananjay200/harvester/blob/master/4.jpg)
 
 
 
