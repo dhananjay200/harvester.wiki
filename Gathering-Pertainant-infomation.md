@@ -632,7 +632,7 @@ Overall dimensions:
  
  
 _
-
+![](https://github.com/dhananjay200/harvester/blob/master/23.jpg)
 
 
 
@@ -670,7 +670,7 @@ _
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/24.jpg)
 
 
 
@@ -693,7 +693,7 @@ Runway's overall dimensions:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/25.jpg)
 
 
 
@@ -719,7 +719,7 @@ _________
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/26.jpg)
 
 
 
@@ -731,21 +731,9 @@ Overall dimensions:
 •	Length - 2.500 mm;
 •	Width - 700 mm.
  
+![](https://github.com/dhananjay200/harvester/blob/master/27.jpg)
 Vibratory conveyor
-___________
-
-
-
-
-
-
-
-
-
-
-
-
-_____________________________
+________________________________________
 212.4
 Vibrating table (gutter)
 Overall dimensions:
@@ -765,7 +753,7 @@ Technical data:
  
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/28.jpg)
 
 
 
@@ -800,7 +788,7 @@ Other data:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/29.jpg)
 
 
 
@@ -830,7 +818,7 @@ Technical data:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/30.jpg)
 
 
 Vibratory roll designer
@@ -850,7 +838,7 @@ Technical data:
 
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/31.jpg)
 
 
 
