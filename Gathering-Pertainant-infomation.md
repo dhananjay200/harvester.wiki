@@ -42,7 +42,7 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjk34rplKHnAhUazjgGH
 
 It is a steel cage or a kind of a structure  which is mounted in the front  of the harvester which is basically used to bend the crops which is inturn helping to cut the crop at a very pefect angle such that it regrows or in many cases it is used to take off only the top part . the lower part of the crop which uis the straw which uis then used to feed the cattle as fodder.
 
-**•Cutter**          
+# **•Cutter**          
 ![](https://github.com/dhananjay200/harvester/blob/master/4.jpg)
 
 
@@ -144,7 +144,7 @@ Abstract
 The invention relates to an endless conveyor which has a plurality of individual conveying elements which are slidably movable to an extended position laterally of the conveying direction during a conveying run of the conveyor. When the conveyor is mounted on a harvester for harvesting the crop of a row of bushes, vines or canes, the individual elements in their extended position extend below crop dislodging means of the harvester and catch the crop and convey it to a collecting station and this avoids waste. In order to prevent the conveyor from fouling obstacles such as a plant or post during harvesting, there is a device for maintaining the linear speed of the conveyor zero relative to the ground.
 Images (11)
                      
-
+![](https://github.com/dhananjay200/harvester/blob/master/5.jpg)
 
 
 
