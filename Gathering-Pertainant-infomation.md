@@ -362,7 +362,9 @@ Technical data:
  
 
 
-
+![](https://github.com/dhananjay200/harvester/blob/master/11.jpg)           
+![](https://github.com/dhananjay200/harvester/blob/master/12.jpg)               
+![](https://github.com/dhananjay200/harvester/blob/master/13.jpg)
 
 
 
