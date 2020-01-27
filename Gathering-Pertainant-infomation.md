@@ -123,28 +123,28 @@ The difference between ordinary blade and bionic blade becomes apparent by compa
 Figure 5 
 Images of fabricated cutting blades.
 
-### # **3. Cutting Test**
+### # **3. Cutting Test**                                                                   
 The purpose of the test is to analyze the cutting performance of the bionic blade by comparing maximum cutting force required to cut a single stalk, cutting energy consumption, and cutting effect of the bionic blade against an ordinary blade.
 
-**3.1. Test Materials**
+**3.1. Test Materials**                                
 Test materials were obtained from the National Corn Demonstration Base of Wucheng County, Shandong Province on October 9, 2016 (at harvest time). According to the corn harvester work requirements, corn stubble height requirement is approximately 10 cm with an average diameter of 20.5 mm. In order to facilitate quantitative comparative analysis, samples to be used as the test materials had a stubble height of more than 10 cm above the ground with a diameter of 20.5 ± 1 mm, grown well, and no pests on corn stalks. In addition, to maximize chances of maintaining both physical and mechanical properties of corn stalks during harvest along with eliminating the influence of water moisture content change on stalk material properties, experiments should be carried out within 48 h after stalk samples are collected and sealed.
 
 **3.2. Experimental Setup**
 A SUNS UTM6503 microcomputer control electronic universal testing machine was used to carry out the mechanical testing of the collected samples. A self-developed, double-blade cutting device is shown in Figure 6, which can be fitted with either an ordinary or bionic blade along with measurement tools such as a vernier caliper. The universal testing machine used in this study has a measuring range of 100 N~5 KN, with an accuracy grade of 0.5, and a loading speed adjustment range of 0.001~500 mm/min, and the speed relative error rate is within ±1.0%.
  
 
-Figure 6 
-Schematic of the double-blade cutting device. (1) Baseplate, (2) support angle iron of sliding rail, (3) sliding rail, (4) gear fixed angle iron, (5) rack and pinion mechanism, (6) loading head, (7) blade fixed plate, (8) cutting blade, (9) corn stalk, and (10) stalk fixer.
+Figure 6                                                                               
+Schematic of the double-blade cutting device. (1) Baseplate, (2) support angle iron of sliding rail, (3) sliding rail, (4) gear fixed angle iron, (5) rack and pinion mechanism, (6) loading head, (7) blade fixed plate, (8) cutting blade, (9) corn stalk, and (10) stalk fixer.                                                                                                  
 
-During the test, the loading head of the double-blade cutting device was connected with the driving head of the universal testing machine to form a double-blade cutting force testing system, as shown in Figure 7. Loading the universal testing machine at a certain speed resulted in the rack and pinion drive mechanism of the double-blade cutting device engaging in the meshing movement. In turn, the meshing movement of the rack and pinon drives the blades fixed on the fixed plate at the same speed but in the opposite direction. This allows the cut to be made for the corn stalk fixed on the stalk fixing plate. Cutting force and displacement measurements are made through the sensors attached to the universal testing machine measurement system, and a data acquisition system attached to a computer dynamically records the corresponding change over time.
+During the test, the loading head of the double-blade cutting device was connected with the driving head of the universal testing machine to form a double-blade cutting force testing system, as shown in Figure 7. Loading the universal testing machine at a certain speed resulted in the rack and pinion drive mechanism of the double-blade cutting device engaging in the meshing movement. In turn, the meshing movement of the rack and pinon drives the blades fixed on the fixed plate at the same speed but in the opposite direction. This allows the cut to be made for the corn stalk fixed on the stalk fixing plate. Cutting force and displacement measurements are made through the sensors attached to the universal testing machine measurement system, and a data acquisition system attached to a computer dynamically records the corresponding change over time.                                    
 
-**# •Conveyor belt**
-**Conveyor system for a harvester**
+# **•Conveyor belt**                                       
+**Conveyor system for a harvester**                                          
 Abstract
 The invention relates to an endless conveyor which has a plurality of individual conveying elements which are slidably movable to an extended position laterally of the conveying direction during a conveying run of the conveyor. When the conveyor is mounted on a harvester for harvesting the crop of a row of bushes, vines or canes, the individual elements in their extended position extend below crop dislodging means of the harvester and catch the crop and convey it to a collecting station and this avoids waste. In order to prevent the conveyor from fouling obstacles such as a plant or post during harvesting, there is a device for maintaining the linear speed of the conveyor zero relative to the ground.
-Images (11)
+Images (11)                                                                             
                      
-![](https://github.com/dhananjay200/harvester/blob/master/5.jpg)
+![](https://github.com/dhananjay200/harvester/blob/master/5.jpg)                       
 
 
 
@@ -157,36 +157,36 @@ Description
 The invention relates to conveyors for example conveyors used for collecting harvested tree, bush or vine grown crops such as currants, berries, grapes or any other produce grown on trees, or standing bushes or vines.
 Conveyors for receiving and/or conveying objects delivered from above are well known, but it is a drawback with such known conveyors that they often do not catch the majority of the objects being delivered. Thus, when the conveyors are mounted on a machine such as a harvester which moves over the ground, the conveyors, which act as catcher conveyors for harvested fruit, usually do not catch all the harvested fruit which can result in a loss of as much as 50% of the crop. Also, in a field of plants there are obstacles such as the plants themselves, posts and the like which foul the conveyors resulting in damage or a slowing down of the harvesting operation. These considerations effectively require that the conveyors have a zero ground speed. Such a conveyor system is shown in U.S. Pat. No. 3,901,005 to Rohrbach et al. The drive for the catcher conveyors in the aforesaid Rohrbach Patent is synchronised with the drive train to drive wheels of the conveyor and hence will not be effective if the drive wheels slip on the ground over which the harvester moves.
 It is accordingly among the objects of the invention to mitigate the aforesaid disadvantages of the prior art.
-According to one aspect of the invention there is provoded an endless conveyor comprising a plurality of individual conveyor elements comprising a conveying reach and at least part of each of which is movable or compressible in a direction laterally of the conveying direction of the conveying reach of the conveyor.
+According to one aspect of the invention there is provoded an endless conveyor comprising a plurality of individual conveyor elements comprising a conveying reach and at least part of each of which is movable or compressible in a direction laterally of the conveying direction of the conveying reach of the conveyor.                        
 According to a second aspect, the invention provides for a harvesting machine, for harvesting tree, bush, cane- or vine-borne crops such as currants, berries or grapes, having a frame which can be moved along a row of standing trees, bushes, canes or vines and which supports a shaker or beater device to release crop from the tree, bushes or vines, an endless conveyor having a conveying reach adapted to be driven in a conveying direction and having a plurality of individual conveying elements at least part of each of which is movable laterally of the conveying direction of the conveying reach of the conveyor, the elements being shaped and disposed to catch crop released by the shaker or beater device.
 The individual elements are, in a preferred embodiment used for catching a harvested crop, so arranged over a run in the conveying direction, that they present a substantially continuous surface over that run so that substantially no harvested crop falls to the ground. The substantially continuous surface ensures that liquids are maintained by the conveyor when the conveyor is used to convey berries, grapes or other produce likely to exude juice when they are being harvested.
-Each element may suitably comprise a tray- or trough-like element which has a lip along one edge which overlaps an edge of an adjacent tray- or trough-like element of the conveyor.
-The elements of the conveyor may be supported by a pair of parallel chains.
-According to a third aspect, the invention provides a harvester for harvesting tree-, bush-, cane- or vine-borne crops, comprising a frame which can be moved along a row of standing trees, bushes, canes or vines and which supports a shaker or beater device to release the crop, an endless conveyor as hereinbefore defined extending in the longitudinal direction of the harvesting machine, and means for driving the conveyor so that its conveying direction is opposite to the direction of movement of the harvesting machine over the ground and the linear speed of the conveying reach of the conveyor relative to the ground is zero.
-The harvester may be a straddle harvester for harvesting berries or grapes, the harvester including a pair of conveyors as hereinbefore defined of which the elements are adapted to extend into the central passageway through the harvester and to catch and convey harvested berries or grapes.
-According to a fourth aspect, the invention provides, for a harvester for harvesting the crop from standing trees, bushes, canes or vines, which harvesting machine has an endless conveyor for catching and conveying harvested crop which conveyor has a zero relative ground speed, a device for maintaining matched speeds between two objects, comprising means adapted and arranged to receive inputs corresponding respectively with the speed of two objects which speeds are to be maintained matched in a desired ratio, one of the input speeds being detected by a ground speed sensor means independent of ground support means of the harvester, and to provide an output which changes with change in the ratio between the input speeds and which is coupled with and actuates a controller for varying the speed of one of the objects so that the desired matched ratio is maintained.
-According to a fifth aspect of the invention there is provided a device for maintaining the speeds of two objects in a desired ratio, one of which speeds is related to the ground speed of a vehicle, comprising means for receiving signals related to both of the speeds, one of which is derived from said ground speed by direct ground speed sensing means independent of support and drive means of the vehicle, and for generating an error signal in the event the input signals depart from the desired ratio, and a controller connected to said means to receive the error signal and to effect a correction of one of said speeds and thereby maintain the desired ratio.
-The desired ratio may be 1:1, or any other ratio.
-The means may be a gear box which has a shaft connectible with one object, a shaft connectible with the second object and a shaft connectible with the controller, the shafts being operatively connected by a gear train to couple the inputs and output and to maintain the desired ratio.
-The gear train may comprise a differential gear box.
-The controller may be a hydraulic flow control device which includes a valve for controlling hydraulic fluid to a hydraulic motor for driving the first object. Or the controller may be a pneumatic, electrical or mechanical control device which is coupled to a suitable motor for driving the first object.
-Constructions embodying the invention are diagrammatically illustrated, by way of example, in the accompanying drawings, in which:
-FIG. 1 shows a front elevational view of a harvester for tree, bush or vine grown crops including a conveyor according to the invention;
-FIG. 2 is an underneath plan view of part of a first conveyor;
-FIG. 3 is a view to an enlarged scale of an element of the conveyor of FIG. 2;
-FIG. 4 is a side elevational view of the element of FIG. 3;
-FIG. 5 is a plan view of part of the conveyor of FIGS. 2 to 4 showing retraction of the elements in a conveyor run;
-FIG. 6 is a schematic view in plan of the harvester of FIG. 1;
-FIG. 7 shows a schematic side elevational view of the conveyor of FIGS. 2 to 6 of the harvester;
-FIG. 8 is a schematic perspective view from above and in front of a harvester for tree, bush or vine grown crops with parts such as main and sub-frames and shaker devices removed for clarity but showing a second embodiment of conveyor, of which there are two extending longitudinally of the harvester;
-FIG. 9 shows a detail of the operation of the second embodiment of conveyor on the harvester;
-FIG. 10 shows a plan view of a crop catching/conveyor run of one of the conveyors;
-FIG. 11 shows a plan view, with part in phantom, of an element of the second embodiment of conveyor;
-FIG. 12 shows an end elevational view, with part in phantom, of an element of the second embodiment of conveyor;
-FIG. 13 shows a side elevational view of a second embodiment of conveyor in position on a harvester;
-FIG. 14 shows a transverse cross-section on line A--A of FIG. 13;
-FIG. 15 shows a transverse cross-section on line B--B of FIG. 13;
-FIG. 16 shows a schematic perspective view of another arrangement of the second embodiment of conveyor, with details of the harvester itself omitted;
+Each element may suitably comprise a tray- or trough-like element which has a lip along one edge which overlaps an edge of an adjacent tray- or trough-like element of the conveyor.                                                                                        
+The elements of the conveyor may be supported by a pair of parallel chains.                                      
+According to a third aspect, the invention provides a harvester for harvesting tree-, bush-, cane- or vine-borne crops, comprising a frame which can be moved along a row of standing trees, bushes, canes or vines and which supports a shaker or beater device to release the crop, an endless conveyor as hereinbefore defined extending in the longitudinal direction of the harvesting machine, and means for driving the conveyor so that its conveying direction is opposite to the direction of movement of the harvesting machine over the ground and the linear speed of the conveying reach of the conveyor relative to the ground is zero.                                                                               
+The harvester may be a straddle harvester for harvesting berries or grapes, the harvester including a pair of conveyors as hereinbefore defined of which the elements are adapted to extend into the central passageway through the harvester and to catch and convey harvested berries or grapes.                                               
+According to a fourth aspect, the invention provides, for a harvester for harvesting the crop from standing trees, bushes, canes or vines, which harvesting machine has an endless conveyor for catching and conveying harvested crop which conveyor has a zero relative ground speed, a device for maintaining matched speeds between two objects, comprising means adapted and arranged to receive inputs corresponding respectively with the speed of two objects which speeds are to be maintained matched in a desired ratio, one of the input speeds being detected by a ground speed sensor means independent of ground support means of the harvester, and to provide an output which changes with change in the ratio between the input speeds and which is coupled with and actuates a controller for varying the speed of one of the objects so that the desired matched ratio is maintained.                                                                
+According to a fifth aspect of the invention there is provided a device for maintaining the speeds of two objects in a desired ratio, one of which speeds is related to the ground speed of a vehicle, comprising means for receiving signals related to both of the speeds, one of which is derived from said ground speed by direct ground speed sensing means independent of support and drive means of the vehicle, and for generating an error signal in the event the input signals depart from the desired ratio, and a controller connected to said means to receive the error signal and to effect a correction of one of said speeds and thereby maintain the desired ratio.                                   
+The desired ratio may be 1:1, or any other ratio.                                                              
+The means may be a gear box which has a shaft connectible with one object, a shaft connectible with the second object and a shaft connectible with the controller, the shafts being operatively connected by a gear train to couple the inputs and output and to maintain the desired ratio.                                                                        
+The gear train may comprise a differential gear box.                                                                                             
+The controller may be a hydraulic flow control device which includes a valve for controlling hydraulic fluid to a hydraulic motor for driving the first object. Or the controller may be a pneumatic, electrical or mechanical control device which is coupled to a suitable motor for driving the first object.                                        
+Constructions embodying the invention are diagrammatically illustrated, by way of example, in the accompanying drawings, in which:                                        
+FIG. 1 shows a front elevational view of a harvester for tree, bush or vine grown crops including a conveyor according to the invention;                                                  
+FIG. 2 is an underneath plan view of part of a first conveyor;      
+FIG. 3 is a view to an enlarged scale of an element of the conveyor of FIG. 2;               
+FIG. 4 is a side elevational view of the element of FIG. 3;                   
+FIG. 5 is a plan view of part of the conveyor of FIGS. 2 to 4 showing retraction of the elements in a conveyor run;      
+FIG. 6 is a schematic view in plan of the harvester of FIG. 1;                          
+FIG. 7 shows a schematic side elevational view of the conveyor of FIGS. 2 to 6 of the harvester;                      
+FIG. 8 is a schematic perspective view from above and in front of a harvester for tree, bush or vine grown crops with parts such as main and sub-frames and shaker devices removed for clarity but showing a second embodiment of conveyor, of which there are two extending longitudinally of the harvester;                     
+FIG. 9 shows a detail of the operation of the second embodiment of conveyor on the harvester;                     
+FIG. 10 shows a plan view of a crop catching/conveyor run of one of the conveyors;                          
+FIG. 11 shows a plan view, with part in phantom, of an element of the second embodiment of conveyor;                           
+FIG. 12 shows an end elevational view, with part in phantom, of an element of the second embodiment of conveyor;                        
+FIG. 13 shows a side elevational view of a second embodiment of conveyor in position on a harvester;         
+FIG. 14 shows a transverse cross-section on line A--A of FIG. 13;           
+FIG. 15 shows a transverse cross-section on line B--B of FIG. 13;                       
+FIG. 16 shows a schematic perspective view of another arrangement of the second embodiment of conveyor, with details of the harvester itself omitted;                                
 FIG. 17 shows a third angle projection of a speed matching device for maintaining the speed of the first or second embodiment of conveyor zero with respect to the ground over which the harvester traverses;
 FIG. 18 shows a schematic side elevational view of harvester in which the height of the conveyors can be adjusted; and
 FIG. 19 shows a transverse sectional view of a catcher trough or tray forming a conveying element of the conveyor.
@@ -741,54 +741,54 @@ Overall dimensions:
 •	total width – 800 mm;
 Technical data:
 
-·    Manufacturer – „COX” Cox and Plant Products Ltd. - USA
-·    gutter working length – 3.850 mm;
-·    gutter's width – 350 mm;
-·    side's height – 110 mm;
-·    Construction – carbon steel;
-·    electromagnet drive;
-·    Machine number – HS 3366;
-·    weight – 735 kg.
+·    Manufacturer – „COX” Cox and Plant Products Ltd. - USA                               
+·    gutter working length – 3.850 mm;                                          
+·    gutter's width – 350 mm;                          
+·    side's height – 110 mm;                         
+·    Construction – carbon steel;                   
+·    electromagnet drive;                        
+·    Machine number – HS 3366;                         
+·    weight – 735 kg.                  
  
  
 
 
-![](https://github.com/dhananjay200/harvester/blob/master/28.jpg)
+![](https://github.com/dhananjay200/harvester/blob/master/28.jpg)                        
 
 
 
 
 
-Vibrating table (gutter)
-________________________________________
-212.3
-Vibratory washer
-It is used in the vegetable-fruit industry for washing different kinds of vegetables and fruit.
-Overall dimensions:
-•	length - 2.450 mm;
-•	width - 1.400 mm;
-•	height - 1.300 mm.
-Vibrating part dimensions:
+Vibrating table (gutter)                                       
+________________________________________                                        
+212.3                            
+Vibratory washer                        
+It is used in the vegetable-fruit industry for washing different kinds of vegetables and fruit.                   
+Overall dimensions:                 
+•	length - 2.450 mm;                                     
+•	width - 1.400 mm;                       
+•	height - 1.300 mm.                  
+Vibrating part dimensions:                  
 •	length - 2.270 mm;
-•	width at infeed - 940 mm;
-•	width at outlet - 740 mm;
-•	sides' height at infeed - 200 mm;
-•	sides' height at outlet - 100 mm.
-Technical data:
-•	capacity - 3 t/h;
-•	engine power - 0,75 kW;
-•	power supply - 3 x 380V, 50Hz.
-Other data:
-•	At the infeed side water runs through thin slot - on the whole width of the washing table;
-•	On 3/4 length of the washing table there are 17 snouts located on three horizontal pipes;
-•	Washing table - made of stainless steel;
-•	Construction - made of carbon steel;
+•	width at infeed - 940 mm;                           
+•	width at outlet - 740 mm;                  
+•	sides' height at infeed - 200 mm;                                  
+•	sides' height at outlet - 100 mm.                              
+Technical data:                              
+•	capacity - 3 t/h;                        
+•	engine power - 0,75 kW;                       
+•	power supply - 3 x 380V, 50Hz.                     
+Other data:                 
+•	At the infeed side water runs through thin slot - on the whole width of the washing table;            
+•	On 3/4 length of the washing table there are 17 snouts located on three horizontal pipes;            
+•	Washing table - made of stainless steel;              
+•	Construction - made of carbon steel;            
  
  
 
 
 
-![](https://github.com/dhananjay200/harvester/blob/master/29.jpg)
+![](https://github.com/dhananjay200/harvester/blob/master/29.jpg)                             
 
 
 
@@ -797,54 +797,54 @@ Other data:
 
 
 
-Vibratory washer
+Vibratory washer                       
+________________________________________                          
+212.2                                
+Vibratory separator                
+It's used in fruit and vegetable industry for separating fruits and vegetables according to their size.     
+Overall dimensions:                            
+•	length - 1.650 mm;                      
+•	width - 1.300 mm;                          
+•	height - 1.120 mm.                       
+Technical data:                        
+•	efficiency ~2 t/h;                    
+•	engine power - 0,75 kW;                        
+•	power supply - 3 x 380V, 50Hz.                             
+ 
+
+
+
+
+
+
+
+![](https://github.com/dhananjay200/harvester/blob/master/30.jpg)                             
+
+
+Vibratory roll designer                                
 ________________________________________
-212.2
-Vibratory separator
-It's used in fruit and vegetable industry for separating fruits and vegetables according to their size.
+212.1                                             
+Slotted and vibrating dripping machine                  
+It's used in fruit and vegetable industry for separating impurities.                   
 Overall dimensions:
-•	length - 1.650 mm;
-•	width - 1.300 mm;
-•	height - 1.120 mm.
-Technical data:
-•	efficiency ~2 t/h;
-•	engine power - 0,75 kW;
-•	power supply - 3 x 380V, 50Hz.
+•	length - 1.650 mm;                     
+•	width - 1.300 mm;                  
+•	height - 1.120 mm.                 
+Technical data:              
+•	efficiency ~2 t/hr;                 
+•	engine power - 0,75 kW;                       
+•	power supply - 3 x 380V, 50Hz.              
  
 
 
 
-
-
-
-
-![](https://github.com/dhananjay200/harvester/blob/master/30.jpg)
-
-
-Vibratory roll designer
-________________________________________
-212.1
-Slotted and vibrating dripping machine
-It's used in fruit and vegetable industry for separating impurities.
-Overall dimensions:
-•	length - 1.650 mm;
-•	width - 1.300 mm;
-•	height - 1.120 mm.
-Technical data:
-•	efficiency ~2 t/hr;
-•	engine power - 0,75 kW;
-•	power supply - 3 x 380V, 50Hz.
- 
-
-
-
-![](https://github.com/dhananjay200/harvester/blob/master/31.jpg)
+![](https://github.com/dhananjay200/harvester/blob/master/31.jpg)                     
 
 
 
 
 
-Slotted and vibrating dripping machine
+Slotted and vibrating dripping machine              
 
 
 
