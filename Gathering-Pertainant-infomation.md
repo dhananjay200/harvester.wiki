@@ -62,40 +62,34 @@ Existing corn harvester cutting blades have problems associated with large cutti
 ***
 
 
-**1. Introduction**
-In the recent years, minimizing energy consumption along with building a resource-saving and environment-friendly society has become a high priority in today’s world. Also, agricultural processes have seen a fast pace of modernization, which have resulted in an increased mechanization of agricultural production. As a result, total power consumption of agricultural machinery has been rising, which in turn results in higher energy consumption of agricultural production equipment. As one of the world’s major food crops, corn has been planted over large-areas across the world. Due to this, there is a requirement for a large number of corn harvesting machinery. Thus, minimizing the energy consumption of a corn harvester would significantly contribute to the reduction of carbon emissions of global agricultural equipment [1, 2]. A cutting blade is one of the key working parts of a corn harvester. As corn stalks are typically brawnier, the cutting process requires significantly large amounts of energy for corn harvesting, so small cutting resistance and low energy consumption requirements of the cutting blade are greatly beneficial and contribute to total energy consumption reduction for a corn harvester machine.   
+**1. Introduction**                                        
+In the recent years, minimizing energy consumption along with building a resource-saving and environment-friendly society has become a high priority in today’s world.  
 
 In present-day harvesters, two types of blades are used in corn harvesters, rotary type and reciprocating type. Among these two blade types, significantly higher proportion of research reported in literature has focused on rotary blades, where focus was on structural aspects and motion parameters of the blade [3, 4]. In the case of the reciprocating cutting blade, discussions focused primarily on blade arrangement and motion parameter matching [5, 6]. It is important to note that there is a lack of focus on blade structure parameters in this particular case. Currently, reciprocating cutting blades on the corn harvester use the triangle tip tooth type blades, which are widely used in rice and wheat harvesters. Using the rice and wheat harvester blade to cut corn stalks results in large cutting resistance, high energy consumption, and poor quality of stubble along with other issues. These issues can be attributed to the difference in the corn stalk from the rice and wheat stalk. Therefore, there is an urgent need to develop a new type of reciprocating cutting blades for cutting corn stalk.     
 
 Bionics as an emerging interdisciplinary field provides researchers with new research ideas and effective research methods in solving various problems including energy conservation and improving quality of cutting tools [7]. Insects and animals in nature through competition for survival have evolved over several million years. Evolution has resulted in excellent optimization of geometric structures and efficient energy utilization so that their physiological characteristics are highly adapted to the environment [8–10]. The application of animal physiology and morphology to agricultural machinery design through bionics has received considerable attention over the recent years. Bionics has been applied in the design of components of tools such as openers, plow, and stubble rotary tiller to allow drag reduction and reduce energy consumption. Qaisrani et al. [11, 12] and Soni and Salokhe [13, 14] applied bionic principles to the design of a bulldozer and ploughshare by using the convex hull structure of the mantis head and the beetle and designed the bionic bulldozer and bionic plowshares, respectively. A contrast test showed that the design based on bionic principles resulted in drag reduction in the range of 8% to 36%. Zhang et al. [15] applied structural characteristics of the rat claw to the design of a deep loosening shovel. This bionic shovel was designed using an exponential function curve. The contrast test showed that the bionic cultivation resistance of the deep loosening shovel was reduced by 8.5% to 39.5%. Similarly, based on the morphological characteristics of the mantis foot, a bionic cutting blade was designed by Li et al. [4, 16], which was demonstrated to lower both cutting force and energy consumption by 23% compared to an ordinary blade, and the effect of drag reduction was obvious.
 
-Longicorn beetle called nature’s “Sawyer” is a harmful pest commonly found on woody plants and grasses [17–19]. The unique curved tooth structure of the longicorn’s palate has excellent chewing and cutting performance, which can easily crush or pinch stalks and branches of a plant. This often results in the plants becoming weak and often dying. In this paper, we focus on taking advantage of this problem. Using the palate of a common Longicorn beetle, B. horsfieldi (Batocera horsfieldi), as the bionic prototype and applying characteristics of B. horsfieldi’s palate to the design of cutting blades of a corn harvester, we focus on the development of a suitable cutting blade design for the corn harvester with low resistance, low energy consumption, and good quality stubble.
+
 
 **2. Bionic Blade Design**
 
 _2.1. Analysis of B. horsfieldi Palate Structure and Morphology_
 
-B. horsfieldi (Figure 1) is typically 32 to 65 mm long, 9 to 20 mm wide, and has black or dark brown color. B. longicorn palate (Figure 2) is typically found to be 5 to 8 mm long, 3 to 5 mm wide with black semicrescent-shaped symmetrical morphology. The tooth edge (as shown in Figure 2, OP is tooth profile section) is sharp and surrounded by arc-shaped protrusions outside the maxilla to ensure that tooth edge has high strength. When eating, the left and right palates perform a simultaneous cutting movement directed towards the middle to cutoff the plant stalk. Kinematic characteristics of the palates are similar to the reciprocating double blades of a corn harvester in this paper, which is also the basis of this paper using the palate as a biomimetic object.
+B. horsfieldi (Figure 1) is typically 32 to 65 mm long, 9 to 20 mm wide, and has black or dark brown color. B. longicorn palate (Figure 2) is typically found to be 5 to 8 mm long, 3 to 5 mm wide with black semicrescent-shaped symmetrical morphology. The tooth edge (as shown in Figure 2, OP is tooth profile section) is sharp and surrounded by arc-shaped protrusions outside the maxilla to ensure that tooth edge has high strength. When eating, the left and right palates perform a simultaneous cutting movement directed towards the middle to cutoff the plant stalk. Kinematic characteristics of the palates are similar to the reciprocating double blades of a corn harvester in this paper, which is also the basis of this paper using the palate as a biomimetic object.          
  
-
-Figure 1 
-Typical specimen of B. horsfieldi.
- 
-
-Figure 2 
-Magnified view of the B. horsfieldi palate.
-
 **2.2. Contour Extraction of the Palate**
 
-In Figure 2, O is the origin of the reference coordinate system, and OP is along the X-axis, a 2D plane exists along the Cartesian coordinate system XOY. Contour points of the palate were extracted using the Training Image Labeler image-processing tool in MATLAB (MathWorks, USA) [20]. Coordinates of the extracted boundary points are plotted by to extract the polynomial equation of the palate. Figure 3 shows the extracted profile of the cutting parts and the fitting curve of the B. horsfieldi palate. The following equation is the palate fitting curve equation.where .
+In Figure 2, O is the origin of the reference coordinate system, and OP is along the X-axis, a 2D plane exists along the Cartesian coordinate system XOY. Contour points of the palate were extracted using the Training Image Labeler image-processing tool in MATLAB (MathWorks, USA) [20]. Coordinates of the extracted boundary points are plotted by to extract the polynomial equation of the palate. Figure 3 shows the extracted profile of the cutting parts and the fitting curve of the B. horsfieldi palate. The following equation is the palate fitting curve equation.                       
  
-
-Figure 3 
-Extracted profile of B. horsfieldi palate (red) and the curve fit of the palate profile (black).
 Coordinate points of O′ and P′ in Figure 3 correspond to points O and P in Figure 2. From the curve fit of the tooth profile shown in Figure 3, we can see that the length of the curved tooth of the palate O′P′ is 5.0 mm and palate height h is 0.9 mm. Correlation coefficient  of the fitted curve is 0.994, which indicated a good fit implying that the curve shape is highly similar to the actual contour curve of the palate.
 
 **2.3. Bionic Blade Design**
-In order to facilitate comparative analysis, the bionic blade used the same substrate structural parameters as the ordinary rice and wheat harvester blade, that is, a = 76 mm, b = 120 mm, c = 51 mm, d = 29 mm, e = 13 mm, h = 18 mm, k = 6.2 mm, and t = 2.3 mm. The basic structural parameters of the blade substrate were used to build a 3D model of the bionic blade in PRO/E (PTC, USA). The spline-shaped palate profile was fitted using a spline curve, and the palate profile spline was evenly arranged on both sides of the blade. The tooth grooves on the blade edge were machined using a grinding die with the same shape as the palate profile. The direction of the groove was in parallel to the direction of the blade cutting motion to ensure that the cutting edge is sufficiently strong to minimize cutting resistance. Figures 4(a) and 4(b) show the structural diagram of the ordinary blade and bionic blade, respectively.
+In order to facilitate comparative analysis, the bionic blade used the same substrate structural parameters as the ordinary rice and wheat harvester blade, that is, a = 76 mm, b = 120 mm, c = 51 mm, d = 29 mm, e = 13 mm, h = 18 mm, k = 6.2 mm, and t = 2.3 mm. The basic structural parameters of the blade substrate were used to build a 3D model of the bionic blade in PRO/E (PTC, USA). The spline-shaped palate profile was fitted using a spline curve, and the palate profile spline was evenly arranged on both sides of the blade. The tooth grooves on the blade edge were machined using a grinding die with the same shape as the palate profile. The direction of the groove was in parallel to the direction of the blade cutting motion to ensure that the cutting edge is sufficiently strong to minimize cutting resistance. Figures 4(a) and 4(b) show the structural diagram of the ordinary blade and bionic blade, respectively.                       
+ 
+(a) Ordinary blade
+(b) Bionic blade
+
+The difference between ordinary blade and bionic blade becomes apparent by comparing the two design, as shown in Figure 4. The difference is primarily due to the aspect of tooth profile, pitch, and height. In the case of an ordinary blade, the teeth are triangular in shape with a tooth pitch m1 of 2.6 mm and tooth height n1 of 2.0 mm. In contrast, the tooth profile of the bionic blade is a curved groove based on the curve fit “s” in Figure 4(b) of the B. horsfieldi palate profile. From the measurements of the palate shape, the bionic blade pitch m2 is 5.0 mm and tooth height n2 is 0.9 mm. Images of the actual fabricated ordinary blade and bionic blade.                            
  
 (a) Ordinary blade
  
@@ -103,35 +97,17 @@ In order to facilitate comparative analysis, the bionic blade used the same subs
  
 (a) Ordinary blade 
 (b) Bionic blade
-Figure 4 
-Structure of the cutting blade.
-The difference between ordinary blade and bionic blade becomes apparent by comparing the two design, as shown in Figure 4. The difference is primarily due to the aspect of tooth profile, pitch, and height. In the case of an ordinary blade, the teeth are triangular in shape with a tooth pitch m1 of 2.6 mm and tooth height n1 of 2.0 mm. In contrast, the tooth profile of the bionic blade is a curved groove based on the curve fit “s” in Figure 4(b) of the B. horsfieldi palate profile. From the measurements of the palate shape, the bionic blade pitch m2 is 5.0 mm and tooth height n2 is 0.9 mm. Images of the actual fabricated ordinary blade and bionic blade are shown in Figures 5(a) and 5(b).
- 
-(a) Ordinary blade
- 
-(b) Bionic blade
- 
-(a) Ordinary blade 
-(b) Bionic blade
-Figure 5 
-Images of fabricated cutting blades.
 
-# **3. Cutting Test**                                                                                                                                           
-The purpose of the test is to analyze the cutting performance of the bionic blade by comparing maximum cutting force required to cut a single stalk, cutting energy consumption, and cutting effect of the bionic blade against an ordinary blade.
 
-**3.1. Test Materials**                                                                                                     
+## 3. Cutting Test                                                                                                                                                                                      
+The purpose of the test is to analyze the cutting performance of the bionic blade by comparing maximum cutting force required to cut a single stalk, cutting energy consumption, and cutting effect of the bionic blade against an ordinary blade.            
+
+**3.1. Test Materials**                                                                                                                                 
 Test materials were obtained from the National Corn Demonstration Base of Wucheng County, Shandong Province on October 9, 2016 (at harvest time). According to the corn harvester work requirements, corn stubble height requirement is approximately 10 cm with an average diameter of 20.5 mm. In order to facilitate quantitative comparative analysis, samples to be used as the test materials had a stubble height of more than 10 cm above the ground with a diameter of 20.5 ± 1 mm, grown well, and no pests on corn stalks. In addition, to maximize chances of maintaining both physical and mechanical properties of corn stalks during harvest along with eliminating the influence of water moisture content change on stalk material properties, experiments should be carried out within 48 h after stalk samples are collected and sealed.
 
-**3.2. Experimental Setup**                                                    
-A SUNS UTM6503 microcomputer control electronic universal testing machine was used to carry out the mechanical testing of the collected samples. A self-developed, double-blade cutting device is shown in Figure 6, which can be fitted with either an ordinary or bionic blade along with measurement tools such as a vernier caliper. The universal testing machine used in this study has a measuring range of 100 N~5 KN, with an accuracy grade of 0.5, and a loading speed adjustment range of 0.001~500 mm/min, and the speed relative error rate is within ±1.0%.                             
- 
+                                                                                                                  
 
-Figure 6                                                                               
-Schematic of the double-blade cutting device. (1) Baseplate, (2) support angle iron of sliding rail, (3) sliding rail, (4) gear fixed angle iron, (5) rack and pinion mechanism, (6) loading head, (7) blade fixed plate, (8) cutting blade, (9) corn stalk, and (10) stalk fixer.                                                                                                  
-
-During the test, the loading head of the double-blade cutting device was connected with the driving head of the universal testing machine to form a double-blade cutting force testing system, as shown in Figure 7. Loading the universal testing machine at a certain speed resulted in the rack and pinion drive mechanism of the double-blade cutting device engaging in the meshing movement. In turn, the meshing movement of the rack and pinon drives the blades fixed on the fixed plate at the same speed but in the opposite direction. This allows the cut to be made for the corn stalk fixed on the stalk fixing plate. Cutting force and displacement measurements are made through the sensors attached to the universal testing machine measurement system, and a data acquisition system attached to a computer dynamically records the corresponding change over time.                                                                                                                              
-
-# **•Conveyor belt**                                       
+# •Conveyor belt                                      
 **Conveyor system for a harvester**                                          
 Abstract
 The invention relates to an endless conveyor which has a plurality of individual conveying elements which are slidably movable to an extended position laterally of the conveying direction during a conveying run of the conveyor. When the conveyor is mounted on a harvester for harvesting the crop of a row of bushes, vines or canes, the individual elements in their extended position extend below crop dislodging means of the harvester and catch the crop and convey it to a collecting station and this avoids waste. In order to prevent the conveyor from fouling obstacles such as a plant or post during harvesting, there is a device for maintaining the linear speed of the conveyor zero relative to the ground.
