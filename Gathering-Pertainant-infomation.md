@@ -1,4 +1,5 @@
-	# Harvester                    
+ # Harvester      
+              
 Working systems:-    
 •	Shaft     
 •	Cutter     
@@ -8,17 +9,9 @@ Working systems:-
 
 ![](https://github.com/dhananjay200/harvester/blob/master/1.jpg)
 
+•leafy vegetable harvester was developed to enhance mechanized production of herbaceous vegetables such as amaranthus. The harvester was powered from the tractor’s Power – Take – Off (PTO). The ground wheel of the harvester powered the conveyor, which transmits power to the conveyor belts for transporting the harvested vegetable from the cutting unit to the storage bin. The machine was tested under operational and agronomic parameters: knife speeds, forward speeds and vegetable heights. Regression analysis and ANOVA at 0.05 significant level were used to analyse the effects of the parameters on the performance of the harvester. Results during tests indicated that the field capacity of the machine increases linearly with increase in knife speed and forward speed. At 447 rpm knife speed and 5.04 km/hr, the field capacity was 0.18 ha/hr and the harvesting efficiency was 68%. At a reduced forward speed, the field capacity and harvesting efficiency increased to 0.20 ha/hr and 92% respectively. At high vegetable height (average of 69.60 cm), the harvesting efficiency reduced considerable largely due to the frame of the machine which tends to push “standing” vegetables away from the reach of the cutting unit. Keywords: Leafy vegetable, harvester, field capacity, field efficiency .                                
 
-
-
-
-
-
-
-	 
-•leafy vegetable harvester was developed to enhance mechanized production of herbaceous vegetables such as amaranthus. The harvester was powered from the tractor’s Power – Take – Off (PTO). The ground wheel of the harvester powered the conveyor, which transmits power to the conveyor belts for transporting the harvested vegetable from the cutting unit to the storage bin. The machine was tested under operational and agronomic parameters: knife speeds, forward speeds and vegetable heights. Regression analysis and ANOVA at 0.05 significant level were used to analyse the effects of the parameters on the performance of the harvester. Results during tests indicated that the field capacity of the machine increases linearly with increase in knife speed and forward speed. At 447 rpm knife speed and 5.04 km/hr, the field capacity was 0.18 ha/hr and the harvesting efficiency was 68%. At a reduced forward speed, the field capacity and harvesting efficiency increased to 0.20 ha/hr and 92% respectively. At high vegetable height (average of 69.60 cm), the harvesting efficiency reduced considerable largely due to the frame of the machine which tends to push “standing” vegetables away from the reach of the cutting unit. Keywords: Leafy vegetable, harvester, field capacity, field efficiency .
-
-A harvester is disclosed for harvesting leafy vegetables, lettuce and the like which are very delicate and which are grown in precisely configured beds of either a regular or single width (40 inches or 42 inches) or a double width (80 inches). A conveyer/cutter assembly is located on one side of the harvester centerline and has a width somewhat exceeding the width of a single width bed. The wheels on each side are separated by somewhat more than the width of a double bed. The driver and engine is located on the other side of the centerline. Such a harvester can cut single width beds, or can cut double width beds by making a first pass in one direction and a second pass in the other direction. An improved single conveyer/cutter assembly is disclosed along with a method of harvesting and processing leafy vegetables to reduce the amount of debris and unwanted material in the harvested leafy vegetables.
+A harvester is disclosed for harvesting leafy vegetables, lettuce and the like which are very delicate and which are grown in precisely configured beds of either a regular or single width (40 inches or 42 inches) or a double width (80 inches). A conveyer/cutter assembly is located on one side of the harvester centerline and has a width somewhat exceeding the width of a single width bed. The wheels on each side are separated by somewhat more than the width of a double bed. The driver and engine is located on the other side of the centerline. Such a harvester can cut single width beds, or can cut double width beds by making a first pass in one direction and a second pass in the other direction. An improved single conveyer/cutter assembly is disclosed along with a method of harvesting and processing leafy vegetables to reduce the amount of debris and unwanted material in the harvested leafy vegetables.                                     
 
 # **Working systems:-**                                      
 
