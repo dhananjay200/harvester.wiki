@@ -42,7 +42,11 @@ _Step 1: Prepare a list of design objectives Sno. Objective_
 |--|--|
 |1.|Semiautomatic|
 |2.|Portable|
-|3.|User friendly| 
+|3.|User friendly|
+|4.|should be able to cut leafy vegitables| 
+|5.|It should hold the leaves| 
+|6.|movement should be controlled by the user| 
+|7.|crop hygine should be maintained| 
 
 **Problem definition 1.1:-** design a semi-automatic harvester which is portable and user friendly 
  
@@ -54,6 +58,8 @@ _Step 1: Prepare a list of design constraints_
 |1.|Size(2*2*2 feet)|
 |2.|Costly(mostly within 4000 rupees|
 |3.|Work for 3 hours|
+|4.|should cut atleast 10-15 stems at a time|
+|5.|should be water savvy|
 
 **Problem definition 1.2:-** design a semi-automatic harvester which is portable and user friendly which should be within a size of 2 cubic feet and should cost approximately 4000 rupees and should run for at least 3 hours. 
  
@@ -64,8 +70,9 @@ _Step 1: Prepare a list of design functions_
 |--|--|
 |1.|Cut| 
 |2.|clean| 
-|3.|arranging| 
-
+|3.|dry| 
+|4.|arrange|
+**problem definition 1.3:-**  design a semi- automatic harvester which is portable and user friendly which should be within a size of 2 cubic feet and should cost approximately 4000 rupees and should run for atleast 3 hours which is capable of cutting , cleaning and also arrange.  
 **Functions:** 
 
 • Bending of crops.    
@@ -80,18 +87,3 @@ _Step 1: Prepare a list of design functions_
 • Aluminum frame such that it is light and can hoild all the components.             
 • A conveyer belt convenient to hold the spinach.                          
 • A roller such that it rubs the crop against the.                         
-
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
-
