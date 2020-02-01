@@ -71,7 +71,8 @@ _Step 1: Prepare a list of design functions_
 |1.|Cut| 
 |2.|clean| 
 |3.|dry| 
-|4.|arrange|
+|4.|arrange|                                          
+
 **problem definition 1.3:-**  design a semi- automatic harvester which is portable and user friendly which should be within a size of 2 cubic feet and should cost approximately 4000 rupees and should run for atleast 3 hours which is capable of cutting , cleaning and also arrange.  
 **Functions:** 
 
