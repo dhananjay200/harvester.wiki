@@ -194,239 +194,124 @@ The shaft 56 mounts a spider pinion gear 64 in mesh with the spider gear 58. The
 In operation, the unit has essentially three modes, viz. starting, steady state and speed change. In operation, and during the starting mode, the input shaft 59 is rotated by an unloaded ground wheel 52, rotation of which represents the true ground speed of the harvester. The control side gear 61 is therefore rotated and this rotation is transmitted via idler gears 63 to rotate the output side control gear 62. This gear 62 rotates the output shaft 54 coupled to the flow control valve 53. Rotation of the shaft 54 opens the flow control valve 53 and hydraulic oil under pressure from the pump 50 is metered to the hydraulic motor 30a, coupled to the conveyor 26, via line 67. Because hydraulic motors 30a and 55 are piped in series via line 68, when motor 30a rotates, motor 55 will rotate instantaneously with it at the same speed or a ratio depending on the displacement of the two motors. Rotation of motor 55 rotates the input shaft 56 and spider pinion 64 which in turn rotates the spider gear 58 and the spider 60 together with the shaft 60a and the idler gears 63. When the idler gears 63 and input side control gear 61 rotate at the same speed, output side control gear 62 remains stationary, therefore the hydraulic flow control valve 53 will remain in the initial, set, position. The unit is now operating in the steady state mode.                                                                                                            
 
 
-**# Washing system **         
+# Washing system                                                                                                                                                                   
 ![](https://github.com/dhananjay200/harvester/blob/master/5.5.jpg)
-
-
-
-
-
-
-
-
-
-
 
 https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjLioSYqaHnAhWXzjgGHaAhAvQQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fleafy-vegetables-washer-13308649788.html&psig=AOvVaw2sXJGEO11OA_9--XO7qaka&ust=1580130020127183                 
  
-
-
 ![](https://github.com/dhananjay200/harvester/blob/master/6.jpg)
-
-
-
-
-
-
-
-               
- 
 ![](https://github.com/dhananjay200/harvester/blob/master/7.jpg)
+https://www.projx-services.com/wp-content/uploads/2013/01/gwb.jpg                                                
 
-
-
-
-
-
-
-https://www.projx-services.com/wp-content/uploads/2013/01/gwb.jpg
-
-To ensure food safety of leafy vegetables such as lettuce, Perilla, and flat Chinese cabbage, various microorganisms and foreign materials commonly found on the leaf surfaces must be removed or inactivated by sterilization before these the food is consumed, especially when served in large restaurants or school cafeterias. This study was conducted to develop a washing and sterilization system for leafy vegetables. Results showed that the optimum washing times using air bubbles for lettuce and Perilla was five minutes and for flat Chinese cabbage was ten minutes. The percentage of bacteria removed after the optimum washing times were 94, 98, and 76% for lettuce, Perilla, and flat Chinese, respectively. The system was developed so that leafy vegetables contained in a box were continuously moved to pass through the washing, sterilization, and dehydration stages.
-These are the products available in the market which are currently used in the maket.
+To ensure food safety of leafy vegetables such as lettuce, Perilla, and flat Chinese cabbage, various microorganisms and foreign materials commonly found on the leaf surfaces must be removed or inactivated by sterilization before these the food is consumed, especially when served in large restaurants or school cafeterias. This study was conducted to develop a washing and sterilization system for leafy vegetables. Results showed that the optimum washing times using air bubbles for lettuce and Perilla was five minutes and for flat Chinese cabbage was ten minutes. The percentage of bacteria removed after the optimum washing times were 94, 98, and 76% for lettuce, Perilla, and flat Chinese, respectively. The system was developed so that leafy vegetables contained in a box were continuously moved to pass through the washing, sterilization, and dehydration stages.                                                       
+These are the products available in the market which are currently used in the maket.                      
 https://www.sormac.eu/en/machines/leafy-vegetables/
 
 
-**# Salad Washer (Bubble Washer)**                        
-SS Engineers & Consultants specializes in offering an excellent range of Salad Washing Machine that is mainly used for washing leafy vegetables. This machine could be called a bubble washing machine or air bubble washing machine. It is mainly used to wash & clean vegetables, fruits, aquatic product, such as tomatoes, spinach, celery, cucumber, cabbage, Apples, tomatoes, green vegetables, wheat seeding, mango, grapes, and other fruit and vegetable cleaning. It is a special machine for washing & cleaning food. We can also provide Fruit and vegetable washing and drying production line.          
+# Salad Washer (Bubble Washer)                  
+SS Engineers & Consultants specializes in offering an excellent range of Salad Washing Machine that is mainly used for washing leafy vegetables. This machine could be called a bubble washing machine or air bubble washing machine. It is mainly used to wash & clean vegetables, fruits, aquatic product, such as tomatoes, spinach, celery, cucumber, cabbage, Apples, tomatoes, green vegetables, wheat seeding, mango, grapes, and other fruit and vegetable cleaning. It is a special machine for washing & cleaning food. We can also provide Fruit and vegetable washing and drying production line.                  
 ![](https://github.com/dhananjay200/harvester/blob/master/8.jpg)              
- 
-
-
-
-
-
-
-
-
-
-
 https://youtu.be/HEMnSh5rP9c
 
-**•	Vibration table**
+# Vibration table
 https://www.favrinsrl.com/en/cat/oenological-machines/vibrating-fruit-and-vegetable-sorting-table/
 these ae some machines used in some industries:-
 
-**# FRUIT & VEGETABLES INDUSTRY MACHINES**
+# FRUIT & VEGETABLES INDUSTRY MACHINES
 212.18
 Vibration rotator
 
 Machine made of stainless steel.
 It is used for turning over and shaking product in closed containers (i.e. herring in cream).
-Overall dimensions:
-•	length - 2.250 mm;
-•	width - 750 mm;
-•	height - 1.500 mm.
-Technical data:
-•	Manufacturer - TECHMAT;
-•	Type - OBROTNICA WIBRACYJNA;
-•	Machine no. - 351A;
-•	Made in 2010;
-•	belt conveyor with blocking during rotation and shaking;
-•	Conveyor data:
+Overall dimensions:                                                  
+•	length - 2.250 mm;                                                                     
+•	width - 750 mm;                                                                                         
+•	height - 1.500 mm.                                                            
+Technical data:                                         
+•	Manufacturer - TECHMAT;                                        
+•	Type - OBROTNICA WIBRACYJNA;                                      
+•	Machine no. - 351A;                                                       
+•	Made in 2010;                                                             
+•	belt conveyor with blocking during rotation and shaking;                                                 
+•	Conveyor data:                                                           
 
-o	belt width - 120 mm;
-o	length - 1.500 mm;
-o	Motor - 0,12 kW/1.335 U/min;
-o	Vibrator on the conveyor - eccentric.
-•	A cyclic turning machine - pneumatic cylinders connected with wires on circular roads;
-•	Machine housing with 4 revision doors.
-.
- 
-
-![](https://github.com/dhananjay200/harvester/blob/master/9.jpg)        
-![](https://github.com/dhananjay200/harvester/blob/master/10.jpg)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
- 
+o	belt width - 120 mm;                                                               
+o	length - 1.500 mm;                                                                             
+o	Motor - 0,12 kW/1.335 U/min;                                              
+o	Vibrator on the conveyor - eccentric.                                            
+•	A cyclic turning machine - pneumatic cylinders connected with wires on circular roads;                
+•	Machine housing with 4 revision doors.                                            
+![](https://github.com/dhananjay200/harvester/blob/master/9.jpg)                                                        
+![](https://github.com/dhananjay200/harvester/blob/master/10.jpg)                                                 
 ________________________________________
 212.17
-Vibratory conveyor with a drip FEMIA
-Overall dimensions:
-•	total length - 2.450 mm;
-•	total width - 850 mm;
-•	total height - 1.550 mm.
-Technical data:
-•	gutter working length - 1.500 mm;
-•	gutter working width - 600 mm;
-•	A drip tub with a trigger - Ø 200 mm;
-•	Water spray on the gutter;
-•	An eccentric vibrator;
-•	Belt drive - with speed control - gearbox - 1 kW/1.440 U/min.
+Vibratory conveyor with a drip FEMIA                                                       
+Overall dimensions:                                                                     
+•	total length - 2.450 mm;                           
+•	total width - 850 mm;                                   
+•	total height - 1.550 mm.                                
+Technical data:                              
+•	gutter working length - 1.500 mm;                              
+•	gutter working width - 600 mm;                                   
+•	A drip tub with a trigger - Ø 200 mm;                                   
+•	Water spray on the gutter;                                            
+•	An eccentric vibrator;                           
+•	Belt drive - with speed control - gearbox - 1 kW/1.440 U/min.                       
  
  
 
 
-![](https://github.com/dhananjay200/harvester/blob/master/11.jpg)           
-![](https://github.com/dhananjay200/harvester/blob/master/12.jpg)               
-![](https://github.com/dhananjay200/harvester/blob/master/13.jpg)
+![](https://github.com/dhananjay200/harvester/blob/master/11.jpg)                            
+![](https://github.com/dhananjay200/harvester/blob/master/12.jpg)                                  
+![](https://github.com/dhananjay200/harvester/blob/master/13.jpg)                              
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
 ________________________________________
 212.16
-Vibratory machine, directing the product for 600 mm line
-Overall dimensions:
-•	length - 3.500 mm;
-•	width - 2.150 mm;
-•	height - 2.150 mm.
-Technical data:
-•	Manufacturer - CABINPLANT type SLISKE;
-•	motor - 0,37 kW with bevel gear;
-•	motor turnovers - 1370 U/min;
-•	2 membranes;
-•	2 vibrators;
-•	stainless steel (frame) oraz plactic (gutter).             
-![](https://github.com/dhananjay200/harvester/blob/master/14.jpg)
- 
-
-
-
-
-
-https://github.com/dhananjay200/harvester/blob/master/3.jpg
-
-
-
-
-
+Vibratory machine, directing the product for 600 mm line                                                  
+Overall dimensions:                                                                     
+•	length - 3.500 mm;                                                                   
+•	width - 2.150 mm;                                                                  
+•	height - 2.150 mm.                                                   
+Technical data:                                                                              
+•	Manufacturer - CABINPLANT type SLISKE;                                                             
+•	motor - 0,37 kW with bevel gear;                                                     
+•	motor turnovers - 1370 U/min;                                                          
+•	2 membranes;                                                              
+•	2 vibrators;                                    
+•	stainless steel (frame) oraz plactic (gutter).                                                        
+![](https://github.com/dhananjay200/harvester/blob/master/14.jpg)                                        
 _______________________________________
 212.15
-Vibratory gutter (transporter) with sorting, sapping gap
-Overall dimensions:
-•	length - 2.300 mm;
-•	width - 1.050 mm;
-•	height - 600 mm.
-Gutter dimensions:
-•	length - 2.000 mm;
-•	width - 700 mm;
-•	height - 600 mm.
-•	gap:
-o	dimensions – 630 mm x 310 mm;
-o	gap distance – every 3 mm.
-Technical data:
-•	2 vibrators:
-
-o	power - 0,8 kW;
-o	turnovers - 1.430 U/min.
-•	Manufacturer - CABINPLANT, Denmark;
-•	type - CS 70/2-- BTM.
+Vibratory gutter (transporter) with sorting, sapping gap                                 
+Overall dimensions:                                                    
+•	length - 2.300 mm;                                          
+•	width - 1.050 mm;                                                 
+•	height - 600 mm.                                         
+Gutter dimensions:                                                    
+•	length - 2.000 mm;                                   
+•	width - 700 mm;                                          
+•	height - 600 mm.                                          
+•	gap:                                                               
+o	dimensions – 630 mm x 310 mm;                                                         
+o	gap distance – every 3 mm.                                 
+Technical data:                                         
+•	2 vibrators:                                         
+o	power - 0,8 kW;                                                                          
+o	turnovers - 1.430 U/min.                                                                
+•	Manufacturer - CABINPLANT, Denmark;                                                             
+•	type - CS 70/2-- BTM.                                                                                
  
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ![](https://github.com/dhananjay200/harvester/blob/master/15.jpg)          
 ![](https://github.com/dhananjay200/harvester/blob/master/16.jpg)
-
 ________________________________________
 212.14                 
 Completely stainless steel vibratory row material infeeder for belt (i.e. freezing tunnel belt) with separating sieve                   
-Overall dimensions:                        
-•	total length - 2.000 mm             
-•	total width - 1.250 mm                
-•	total height - 740 mm                     
-2 motors data:                         
-•	type - MVSI 15/700 - AB                   
+Overall dimensions:                                                        
+•	total length - 2.000 mm                                              
+•	total width - 1.250 mm                                              
+•	total height - 740 mm                                        
+2 motors data:                                      
+•	type - MVSI 15/700 - AB                               
 •	machine no. - 312522                          
 •	power supply - 220 V - A-1,62 - Y 380 V - A-0,94 - 50 Hz                       
 •	turnovers - 1.500 U/min.                  
